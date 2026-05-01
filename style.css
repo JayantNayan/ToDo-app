@@ -1,0 +1,17 @@
+.formConatiner{
+    margin: 2%;
+}
+.box{
+    border: 2px solid red;
+    margin: 10px;
+    padding: 10px;
+}
+.row{
+    margin: 20px 0 ;
+}
+body{
+    color: aliceblue;
+    text-align: center;
+    background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+}
